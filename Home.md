@@ -1,4 +1,4 @@
-Replacing DEPNotify with Baseline in Jamf Pro
+# Replacing DEPNotify with Baseline in Jamf Pro
 
 This guide will detail how to utilize [Baseline](https://github.com/SecondSonConsulting/Baseline) to provide the same functionality the Jamf [DEPNotify-Starter](https://github.com/jamf/DEPNotify-Starter) script provides. It is assumed you already have a working DEPNotify-Starter workflow currently in use with automated device enrollment. We'll utilize the existing Jamf Pro policies for the Baseline workflow.
 
