@@ -6,14 +6,14 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
    1. Edit the *departmentList* and *buildingList* to match exactly the lists in your Jamf Pro server.
    1. If you intend to use the *setUpByList* and *deployedList* as per the example, modify those lists with values appropriate for your organization. If you want to collect different information, modify those parts as needed. If you don't need to collect additional information beyond tag number, computer name, department and building, you can remove those parts from the script. Note, you may need to modify the height of the *dialogRegistrationResponse* dialog due to the reduced amount of information displayed.
    1. Save the modified script and set it aside for later use.
-1. Create Baseline configuration plist file
+2. Create Baseline configuration plist file
    1. Create your configuration plist file manually or using the template file and set it aside for later use.
-1. Using Whitebox's Packages app, create your custom Baseline package
+3. Using Whitebox's Packages app, create your custom Baseline package
    1. Create your *Baseline-Custom.pkg* installer package manually or using the template file.
    1. Upload your *Baseline-Custom.pkg* installer to Jamf Pro.
-1. Create Jamf Pro PreStage Enrollment
+4. Create Jamf Pro PreStage Enrollment
    1. Create your Jamf Pro PreStage Enrollment and upload the standard Baseline installer package and assign devices to it.
-1. Test the PreStage Enrollment to verify everything is working
+5. Test the PreStage Enrollment to verify everything is working
 
 
 # Workflow 2 - Standard Baseline package
