@@ -2,16 +2,16 @@
 
 Below are the steps needed to create workflow 1 which utilizes a custom created Baseline package with all the necessary assets for the workflow as part of the package. You will need all six of the tools listed earlier to create this workflow.
 
-1. Using Visual Studio Code, Customize the *Registration.sh* script
+1. [Customize the *Registration.sh* script](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-%E2%80%90-Customizing-Scripts#registrationsh)
    1. Edit the *departmentList* and *buildingList* to match exactly the lists in your Jamf Pro server.
    1. If you intend to use the *setUpByList* and *deployedList* as per the example, modify those lists with values appropriate for your organization. If you want to collect different information, modify those parts as needed. If you don't need to collect additional information beyond tag number, computer name, department and building, you can remove those parts from the script. Note, you may need to modify the height of the *dialogRegistrationResponse* dialog due to the reduced amount of information displayed.
    1. Save the modified script and set it aside for later use.
-2. Create Baseline configuration plist file
+2. [Create Baseline configuration plist file](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration)
    1. Create your configuration plist file manually or using the template file and set it aside for later use.
-3. Using Whitebox's Packages app, create your custom Baseline package
+3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/5-%E2%80%90-Creating-Installer-Packages#creating-custom-baseline-package---baseline-custompkg---package-one-and-two)
    1. Create your *Baseline-Custom.pkg* installer package manually or using the template file.
    1. Upload your *Baseline-Custom.pkg* installer to Jamf Pro.
-4. Create Jamf Pro PreStage Enrollment
+4. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/8-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
    1. Create your Jamf Pro PreStage Enrollment and upload the standard Baseline installer package and assign devices to it.
 5. Test the PreStage Enrollment to verify everything is working
 
@@ -20,19 +20,19 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
 
 Below are the steps needed to create workflow 2 which utilizes a standard Baseline package and publicly https hosted *Branding-Customizations.sh* script and *Baseline-Branding-Customizations.pkg* package with all the necessary assets for the workflow as part of the package. You will need all 3 of the tools listed earlier to create this workflow.
 
-1. Using Visual Studio Code, customize the *Registration.sh* script
+1. [Customize the *Registration.sh* script](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-%E2%80%90-Customizing-Scripts#registrationsh)
    1. Edit the *departmentList* and *buildingList* to match exactly the lists in your Jamf Pro server.
    1. If you intend to use the *setUpByList* and *deployedList* as per the example, modify those lists with values appropriate for your organization. If you want to collect different information, modify those parts as needed. If you don't need to collect additional information beyond tag number, computer name, department and building, you can remove those parts from the script. Note, you may need to modify the height of the *dialogRegistrationResponse* dialog due to the reduced amount of information displayed.
    1. Save the modified script and set it aside for later use.
-1. Using Visual Studio Code, customize the *Branding-Customizations.sh* script
+1. [Customize the *Branding-Customizations.sh* script](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-%E2%80%90-Customizing-Scripts#branding-customizationssh)
    1. If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, change the **customizationsPkgName** variable to match the name you use. Change the **hostUrl** variable to the URL you use to host your package.
    1. Upload and host your script on public https site.
-1. Using Whitebox's Packages app, create your *Baseline-Branding-Customizations.pkg* package
+1. [Create your *Baseline-Branding-Customizations.pkg* package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/5-%E2%80%90-Creating-Baseline%E2%80%90Branding%E2%80%90Cusomizations.pkg-Package#creating-baseline-branding-cusomizationspkg-package)
    1. Create your *Baseline-Branding-Customizations.pkg* installer package manually or using the template file.
    1. Upload and host your *Baseline-Branding-Customizations.pkg* installer on a public https site.
-1. Create Baseline configuration profile and scope it appropriately in Jamf Pro.
+1. [Create Baseline configuration profile](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration) and scope it appropriately in Jamf Pro.
    1. Create your configuration profile manually or using the template file.
-1. Create Jamf Pro PreStage Enrollment
+1. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/7-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
    1. Create your Jamf Pro PreStage Enrollment and upload the standard Baseline installer package and assign devices to it.
 1. Test the PreStage Enrollment to verify everything is working
 
