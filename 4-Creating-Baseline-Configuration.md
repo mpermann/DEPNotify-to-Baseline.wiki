@@ -9,7 +9,7 @@ There are several ways to create the configuration file for Baseline. I will det
 Note: If you use a configuration profile, you will want to make sure the profile is delivered as soon as possible. Baseline has a 600 second timeout value on finding a valid configuration file. For methods two and three above, there is an example *BaselineConfig.mobileconfig.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
 
 
-## Creating Configuration Profile – Jamf Pro JSON Method– video of process
+## Creating Configuration Profile – Jamf Pro JSON Method
 
 1. Download the Jamf JSON [file](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json) to your computer.
 2. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
@@ -67,7 +67,7 @@ Note: If you use a configuration profile, you will want to make sure the profile
 23. Click the **Save** button to save and close the profile.
 
 
-## Creating Configuration Profile – iMazing Profile Editor Plist Upload Method – video of process
+## Creating Configuration Profile – iMazing Profile Editor Plist Upload Method
 
 1. Download [iMazing Profile Editor](https://imazing.com/profile-editor), install it in your Applications folder and launch the app.
 2. On the General panel, enter BaselineConfig for the Name of the profile.
@@ -119,7 +119,7 @@ Note: If you use a configuration profile, you will want to make sure the profile
 \*Note: You can't upload the *BaselineConfig.mobileconfig* file created above to Jamf Pro unless it's signed first as it won't be properly interpreted.
 
 
-## Creating Plist Configuration File – iMazing Profile Editor Export Method – video of process
+## Creating Plist Configuration File – iMazing Profile Editor Export Method
 
 If you want to use a plist file to configure Baseline, you will need to deliver a file called "BaselineConfig.plist" to the /usr/local/Baseline folder. The easiest way to create the file is using iMazing Profile Editor to create a profile and export it as a plist. I will detail those steps below. \*Note: The plist file created using the method below can also be uploaded to a configuration profile under the **Application & Custom Settings > Upload** payload. You can't upload the *BaselineConfig.mobileconfig* file created below to Jamf Pro unless it's signed first as it won't be properly interpreted.
 
