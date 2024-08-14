@@ -5,7 +5,7 @@ This guide will detail how to utilize [Baseline](https://github.com/SecondSonCon
 You need to decide what kind of workflow you want to use for your Baseline deployment. You can choose to create and use a custom made, signed and notarized Baseline package or you can use the standard Baseline package. While there are many ways you can create a workflow, this guide will limit itself to the following two workflows:
 
 1. Baseline configuration delivered using a plist-based file which is part of a signed and notarized, custom Baseline installer package deployed in a PreStage Enrollment. Requires Apple Developer ID Installer signing certificate.
-1. Baseline configuration delivered using a configuration profile and the standard Baseline signed and notarized installer package deployed in a PreStage Enrollment. The branding logos, application and policy icons, end user license agreement file and registration script are deployed with an installer package delivered using a script and installer package both hosted on an https server. No Apple Developer ID Installer signing certificate needed for this workflow.
+2. Baseline configuration delivered using a configuration profile and the standard Baseline signed and notarized installer package deployed in a PreStage Enrollment. The branding logos, application and policy icons, end user license agreement file and registration script are deployed with an installer package delivered using a script and installer package both hosted on an https server. No Apple Developer ID Installer signing certificate needed for this workflow.
 
 There are two scripts (*Registration.sh* and *Branding-Customizations.sh*) you need to utilize depending upon the workflow you chose. The *Registration.sh* script provides the "Register Your Mac" functionality to gather data about the device being enrolled. The *Branding-Customizations.sh* script is used with the standard Baseline package to download branding and other customizations needed for that workflow.
 
@@ -14,11 +14,11 @@ Tools Needed
 Depending upon the method you choose for deploying and customizing the Baseline workflow, you may need all or some of the following tools:
 
 1. iMazing Profile Editor application – Free app used to build configuration profile or Baseline plist configuration file.
-1. WhiteBox's Packages application – Free app used to build distribution-based installer packages.
-1. SD Notary 2 application – Free app used to sign and notarize distribution-based custom Baseline installer package for deployment in a PreStage Enrollment. Must have Xcode installed and Apple Developer ID Installer signing certificate installed on the device used to create installer packages.
-1. Apple Developer ID Installer signing certificate – Comes with a paid Apple Developer account and is used to sign and notarize distribution-based installer package. Must be installed on the device used to create installer packages.
-1. Apple Xcode application – Free app used in conjunction with Apple Developer ID Install signing certificate and SD Notary 2 application to sign and notarize installer packages.
-1. Visual Studio Code – Free app used to edit and make changes to scripts used in the Baseline workflow.
+2. WhiteBox's Packages application – Free app used to build distribution-based installer packages.
+3. SD Notary 2 application – Free app used to sign and notarize distribution-based custom Baseline installer package for deployment in a PreStage Enrollment. Must have Xcode installed and Apple Developer ID Installer signing certificate installed on the device used to create installer packages.
+4. Apple Developer ID Installer signing certificate – Comes with a paid Apple Developer account and is used to sign and notarize distribution-based installer package. Must be installed on the device used to create installer packages.
+5. Apple Xcode application – Free app used in conjunction with Apple Developer ID Install signing certificate and SD Notary 2 application to sign and notarize installer packages.
+6. Visual Studio Code – Free app used to edit and make changes to scripts used in the Baseline workflow.
 
 Files You Need to Provide
 
