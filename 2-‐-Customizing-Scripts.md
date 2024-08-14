@@ -24,5 +24,5 @@ The "*Set Up By*" and "*Deployed*" information can be easily changed to collect 
 
 If you have no need for the end user license agreement dialog, you can search for "*eula*" in the *Registration.sh* script and remove those parts. You would no longer need to provide a *eula.md* file in your installer packages.
 
-The script writes a provisioning report called *BaselineConfigData.plist* to /Users/Shared which contains the following information: asset tag number, serial number, device uuid, building, department, set up by name, provision timeframe, provision date, username and EULA response.
+The script writes a provisioning report called *BaselineConfigData.plist* to `/Users/Shared/` which contains the following information: asset tag number, serial number, device uuid, building, department, set up by name, provision timeframe, provision date, username and EULA response.
 # 
