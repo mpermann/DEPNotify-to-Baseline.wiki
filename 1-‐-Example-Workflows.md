@@ -6,7 +6,7 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
    1. Edit the *departmentList* and *buildingList* to match exactly the lists in your Jamf Pro server.
    1. If you intend to use the *setUpByList* and *deployedList* as per the example, modify those lists with values appropriate for your organization. If you want to collect different information, modify those parts as needed. If you don't need to collect additional information beyond tag number, computer name, department and building, you can remove those parts from the script. Note, you may need to modify the height of the *dialogRegistrationResponse* dialog due to the reduced amount of information displayed.
    1. Save the modified script and set it aside for later use.
-2. [Create Baseline configuration plist file](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration)
+2. [Create Baseline configuration plist file](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-plist-configuration-file--imazing-profile-editor-export-method--video-of-process)
    1. Create your configuration plist file manually or using the template file and set it aside for later use.
 3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-%E2%80%90-Creating-Baseline%E2%80%90Custom.pkg-Packages#creating-baseline-custompkg-packages)
    1. Create your *Baseline-Custom.pkg* installer package manually or using the template file.
