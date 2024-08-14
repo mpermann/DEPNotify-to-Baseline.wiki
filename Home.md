@@ -9,7 +9,7 @@ You need to decide what kind of workflow you want to use for your Baseline deplo
 
 There are two scripts (*Registration.sh* and *Branding-Customizations.sh*) you need to utilize depending upon the workflow you chose. The *Registration.sh* script provides the "Register Your Mac" functionality to gather data about the device being enrolled. The *Branding-Customizations.sh* script is used with the standard Baseline package to download branding and other customizations needed for that workflow.
 
-Tools Needed
+## Tools Needed
 
 Depending upon the method you choose for deploying and customizing the Baseline workflow, you may need all or some of the following tools:
 
@@ -20,7 +20,7 @@ Depending upon the method you choose for deploying and customizing the Baseline 
 5. Apple Xcode application – Free app used in conjunction with Apple Developer ID Install signing certificate and SD Notary 2 application to sign and notarize installer packages.
 6. Visual Studio Code – Free app used to edit and make changes to scripts used in the Baseline workflow.
 
-Files You Need to Provide
+## Files You Need to Provide
 
 You need to provide branding logos, application and policy icons and an end user license agreement file to customize the look and feel of the process. The *Logo.png*, *Dialog.png* and *BannerImage.png* files are your branding logos. *Logo.png* and *Dialog.png* should be 1024 by 1024 pixels in size. The *Logo.png* file is used by Baseline to brand its SwiftDialog windows. The *Dialog.png* file is used by SwiftDialog to brand its system notifications. The *BannerImage.png* file, with an optimal size of 700 by 150 pixels, is used during the “Register Your Mac” registration portion to brand the larger SwiftDialog windows. I would suggest a minimum of 512 by 512 pixels for the application and policy icons used in the list view of the SwiftDialog window. You need to provide a markdown formatted file named *eula.md* with your organization's end user license agreement.
 
@@ -31,7 +31,7 @@ You'll also need a signed and notarized Baseline installer package to deploy in 
 If you don't have an Apple Developer ID Installer signing certificate, you will need to use the signed and notarized Baseline installer package available in the Baseline GitHub [repository](https://github.com/SecondSonConsulting/Baseline/releases). You will also need to build and host a *Baseline-Branding-Customizations.pkg*. In addition, you will need to host the *Branding-Customizations.sh* script which will download and install the *Baseline-Branding-Customizations.pkg*.
 
 
-Information Needed for Baseline Configuration Settings
+## Information Needed for Baseline Configuration Settings
 
 You should collect the Jamf policy custom event trigger names or policy IDs for the policies you want to run as part of your workflow. You can use the example table below to record your information.
 
