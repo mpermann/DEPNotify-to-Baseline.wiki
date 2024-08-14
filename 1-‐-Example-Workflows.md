@@ -8,10 +8,10 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
    1. Save the modified script and set it aside for later use.
 2. [Create Baseline configuration plist file](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration)
    1. Create your configuration plist file manually or using the template file and set it aside for later use.
-3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/5-%E2%80%90-Creating-Installer-Packages#creating-custom-baseline-package---baseline-custompkg---package-one-and-two)
+3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-%E2%80%90-Creating-Baseline%E2%80%90Custom.pkg-Packages#creating-baseline-custompkg-packages)
    1. Create your *Baseline-Custom.pkg* installer package manually or using the template file.
    1. Upload your *Baseline-Custom.pkg* installer to Jamf Pro.
-4. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/8-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
+4. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/7-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
    1. Create your Jamf Pro PreStage Enrollment and upload the standard Baseline installer package and assign devices to it.
 5. Test the PreStage Enrollment to verify everything is working
 
