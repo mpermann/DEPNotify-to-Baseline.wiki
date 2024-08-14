@@ -2,14 +2,14 @@
 
 There are some changes you need to make to the *Registration.sh* and *Branding-Customizations.sh* scripts to use them in your environment.
 
-If you plan to use a workflow utilizing the standard signed and notarized Baseline package, you will need to use the *Branding-Customizations.sh* script to download a custom *Baseline-Branding-Customizations.pkg.* The script and custom package need to be hosted on a public https site, like GitHub or an AWS S3 bucket. I'll discuss the changes needed to the *Branding-Customizations.sh* script first.
+If you plan to use a workflow utilizing the standard signed and notarized Baseline package, you will need to use the *Branding-Customizations.sh* script to download a custom *Baseline-Branding-Customizations.pkg.* The script and custom package need to be hosted on a public https site, like GitHub or an AWS S3 bucket.
 
 
-## Branding-Customizations.sh
+## Branding-Customizations.sh Modifications
 
 The [*Branding-Customizations.sh*](https://raw.githubusercontent.com/mpermann/DEPNotify-to-Baseline/main/Branding-Customizations.sh) script is used to download branding and other customizations needed when using the standard Baseline installer package. If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, change the **customizationsPkgName** variable to match the name you use. Change the **hostUrl** variable to the URL you use to host your package.
 
-## Registration.sh
+## Registration.sh Modifications
 
 The [*Registration.sh*](https://raw.githubusercontent.com/mpermann/DEPNotify-to-Baseline/main/Registration.sh) script provides three functions. First, it checks whether the device is running on battery or not and displays a message to the end user requiring connection of the power cord before proceeding. Second, it displays an End User License Agreement and requires the user to agree to the license. Lastly, it provides the "Register Your Mac" functionality to gather data about the device being enrolled. In its current form, the script collects the following required information:
 
