@@ -7,11 +7,11 @@ If you plan to use a workflow utilizing the standard signed and notarized Baseli
 
 ## Branding-Customizations.sh
 
-If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, change the **customizationsPkgName** variable to match the name you use. Change the **hostUrl** variable to the URL you use to host your package.
+The [*Branding-Customizations.sh*](https://raw.githubusercontent.com/mpermann/DEPNotify-to-Baseline/main/Branding-Customizations.sh) script is used to download branding and other customizations needed when using the standard Baseline installer package. If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, change the **customizationsPkgName** variable to match the name you use. Change the **hostUrl** variable to the URL you use to host your package.
 
 ## Registration.sh
 
-The *Registration.sh* script provides three functions. First, it checks whether the device is running on battery or not and displays a message to the end user requiring connection of the power cord before proceeding. Second, it displays an End User License Agreement and requires the user to agree to the license. Lastly, it provides the "Register Your Mac" functionality to gather data about the device being enrolled. In its current form, the script collects the following required information:
+The [*Registration.sh*](https://raw.githubusercontent.com/mpermann/DEPNotify-to-Baseline/main/Registration.sh) script provides three functions. First, it checks whether the device is running on battery or not and displays a message to the end user requiring connection of the power cord before proceeding. Second, it displays an End User License Agreement and requires the user to agree to the license. Lastly, it provides the "Register Your Mac" functionality to gather data about the device being enrolled. In its current form, the script collects the following required information:
 
 1. **Asset Tag** - User entered 5-digit number with regular expression validation
 2. **Computer Name** - User entered computer name
