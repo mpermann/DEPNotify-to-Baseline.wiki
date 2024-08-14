@@ -2,8 +2,8 @@
 
 There are a couple ways to create the configuration profile for Baseline. I will detail both methods for creating the configuration profile
 
-1. Use a custom JSON [file](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json) uploaded into Jamf Pro for creating the profile.
-2. Use [iMazing Profile Editor](https://imazing.com/profile-editor) to create a plist file that can be uploaded to Jamf Pro to create the profile.
+1. Use a custom JSON file uploaded into Jamf Pro for creating the profile.
+2. Use iMazing Profile Editor to create a plist file that can be uploaded to Jamf Pro to create the profile.
 
 Note: You will want to make sure the profile is delivered as soon as possible. Baseline has a 600 second timeout value on finding a valid configuration file. For method two above, there is an example *BaselineConfig.mobileconfig.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
 
