@@ -1,4 +1,4 @@
-# Creating Baseline-Custom.pkg Packages
+# Creating Baseline-Custom.pkg Package
 
 There are several ways to create the required installer package. I will be using WhiteBox's Packages application to build the package. The *Baseline-Custom.pkg* will be a custom Baseline signed and notarized package containing Baseline, branding logos and icons, registration script and configuration plist file. A configuration profile is not needed with this package.
 
