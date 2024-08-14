@@ -14,11 +14,11 @@ If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, c
 The *Registration.sh* script provides three functions. First, it checks whether the device is running on battery or not and displays a message to the end user requiring connection of the power cord before proceeding. Second, it displays an End User License Agreement and requires the user to agree to the license. Lastly, it provides the "Register Your Mac" functionality to gather data about the device being enrolled. In its current form, the script collects the following required information:
 
 1. **Asset Tag** - User entered 5-digit number with regular expression validation
-1. **Computer Name** - User entered computer name
-1. **Department** - User selected department from a provided list of departments - must match list in Jamf Pro
-1. **Building** - User selected building from a provided list of buildings - must match list in Jamf Pro
-1. **Set Up By** - User selected technician name from a provided list of technicians
-1. **Deployed** - User selected period of device deployment
+2. **Computer Name** - User entered computer name
+3. **Department** - User selected department from a provided list of departments - must match list in Jamf Pro
+4. **Building** - User selected building from a provided list of buildings - must match list in Jamf Pro
+5. **Set Up By** - User selected technician name from a provided list of technicians
+6. **Deployed** - User selected period of device deployment
 
 The "*Set Up By*" and "*Deployed*" information can be easily changed to collect other information relevant to your provisioning workflow. Or you can remove it altogether. Search the *Registration.sh* for "*setUpBy*" and "*deployed*" to find the relevant parts in the script.
 
