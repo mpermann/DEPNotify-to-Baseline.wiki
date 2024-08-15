@@ -48,23 +48,23 @@ The *Logo.png*, *Dialog.png* and *BannerImage.png* files are your branding logos
 
 You can save a bit of time and use the sample file as a starting point. The *Baseline-Custom.zip* file contains the Packages project file along with all the additional files needed to build the package. All the permissions are properly set on the files as well. Do the following to make use of the files:
 
-1. Download the *Baseline-Custom.zip* file you want to use as a starting point.
+1. Download the [*Baseline-Custom.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/Baseline-Custom.zip) file you want to use as a starting point.
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
-3. You ***MUST*** move the uncompressed folder to /Users/Shared/ for everything to work correctly. Move the uncompressed folder named "Baseline-Custom" to /Users/Shared/ on your drive.
-4. You'll find the Packages project file located inside the folder you moved. The path to the project file is /Users/Shared/Baseline-Custom/Baseline-Custom.pkgproj.
+3. You ***MUST*** move the uncompressed folder to `/Users/Shared/` for everything to work correctly. Move the uncompressed folder named "Baseline-Custom" to `/Users/Shared/` on your drive.
+4. You'll find the Packages project file located inside the folder you moved. The path to the project file is `/Users/Shared/Baseline-Custom/Baseline-Custom.pkgproj`.
 5. Open the Packages application and click the **Cancel** button when the "New Project" screen appears.
 6. Go to the **File** menu and choose "Open" and navigate to the appropriate path as referenced in step 4 and select the appropriate file and click the **Open** button.
 7. You'll need to adjust the package identifier by going to **Sidebar** > **Baseline-Custom** > **Settings** > **Identifier** and changing it to a value appropriate for your organization.
 8. You may need to adjust the package version number located at **Sidebar** > **Baseline-Custom** > **Settings** > **Version.**
 9. Now you can click on the Payload tab to begin replacing the provided example files with ones you've created yourself. You will also need to modify the Registration.sh script. Check out the "Customizing the Register Your Mac" section for further details on what you may need to modify in the Registration.sh script. Things you want to change include:
    1. Branding logos:
-      1. /Library/Application Support/Dialog/Dialog.png - keep the same name for your replacement of the *Dialog.png* file
-      1. /usr/local/Baseline/Icons/Logo.png - keep the same name for your replacement of the *Logo.png* file
-      1. /usr/local/Baseline/Icons/BannerImage.png - keep the same name for your replacement of the BannerImage.png file
+      1. `/Library/Application Support/Dialog/Dialog.png` - keep the same name for your replacement of the *Dialog.png* file
+      1. `/usr/local/Baseline/Icons/Logo.png` - keep the same name for your replacement of the *Logo.png* file
+      1. `/usr/local/Baseline/Icons/BannerImage.png` - keep the same name for your replacement of the BannerImage.png file
    1. EULA agreement:
-      1. /Users/Shared/eula.md - keep the same name for your replacement of the eula.md file
+      1. `/Users/Shared/eula.md` - keep the same name for your replacement of the eula.md file
    1. Application and policy icons:
-      1. /usr/local/Baseline/Icons/ - add your application and policy icons to this location
+      1. `/usr/local/Baseline/Icons/` - add your application and policy icons to this location
    1. Registration.sh script variable values to change:
       1. departmentList - list must match exactly the list of Departments in Jamf Pro
       1. buildingList - list must match exactly the list of Buildings in Jamf Pro
