@@ -27,7 +27,7 @@ Below are the steps needed to create workflow 2 which utilizes a standard Baseli
 1. [Customize the *Branding-Customizations.sh* script](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-Customizing-Scripts#branding-customizationssh-modifications)
    1. If you plan on using a name other than *Baseline-Branding-Customizations.pkg*, change the **customizationsPkgName** variable to match the name you use. Change the **hostUrl** variable to the URL you use to host your package.
    1. Upload and host your script on public https site.
-1. [Create your *Baseline-Branding-Customizations.pkg* package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/5-%E2%80%90-Creating-Baseline%E2%80%90Branding%E2%80%90Cusomizations.pkg-Package#creating-baseline-branding-cusomizationspkg-package)
+1. [Create your *Baseline-Branding-Customizations.pkg* package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-Creating-Custom-Baseline-Package#creating-baseline-custompkg-package)
    1. Create your *Baseline-Branding-Customizations.pkg* installer package manually or using the template file.
    1. Upload and host your *Baseline-Branding-Customizations.pkg* installer on a public https site.
 1. [Create Baseline configuration profile](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration) and scope it appropriately in Jamf Pro.
