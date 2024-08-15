@@ -8,7 +8,7 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
    1. Save the modified script and set it aside for later use.
 2. [Create Baseline configuration plist file](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-Creating-Configuration-File#creating-baseline-configuration-plist-file)
    1. Create your configuration plist file manually or using the template file and set it aside for later use.
-3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-%E2%80%90-Creating-Baseline%E2%80%90Custom.pkg-Packages#creating-baseline-custompkg-packages)
+3. [Create your custom Baseline package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-Creating-Custom-Baseline-Package#creating-baseline-custompkg-package)
    1. Create your *Baseline-Custom.pkg* installer package manually or using the template file.
    1. Upload your *Baseline-Custom.pkg* installer to Jamf Pro.
 4. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/7-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
