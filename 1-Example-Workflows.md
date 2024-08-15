@@ -30,7 +30,7 @@ Below are the steps needed to create workflow 2 which utilizes a standard Baseli
 1. [Create your *Baseline-Branding-Customizations.pkg* package](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/6-Creating-Custom-Baseline-Package#creating-baseline-custompkg-package)
    1. Create your *Baseline-Branding-Customizations.pkg* installer package manually or using the template file.
    1. Upload and host your *Baseline-Branding-Customizations.pkg* installer on a public https site.
-1. [Create Baseline configuration profile](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/4-%E2%80%90-Creating-Baseline-Configuration#creating-baseline-configuration) and scope it appropriately in Jamf Pro.
+1. [Create Baseline configuration profile](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/3-Creating-Configuration-File#creating-baseline-configuration-profile) and scope it appropriately in Jamf Pro.
    1. Create your configuration profile manually or using the template file.
 1. [Create Jamf Pro PreStage Enrollment](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/7-%E2%80%90-Creating-a-PreStage-Enrollment-in-Jamf-Pro#creating-a-prestage-enrollment-in-jamf-pro)
    1. Create your Jamf Pro PreStage Enrollment and upload the standard Baseline installer package and assign devices to it.
