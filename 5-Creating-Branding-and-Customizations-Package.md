@@ -35,7 +35,7 @@ The *Logo.png*, *Dialog.png* and *BannerImage.png* files are your branding logos
 
 You can save a bit of time and use the sample file as a starting point. The *Baseline-Branding-Customizations.zip* file contains the Packages project file along with all the additional files needed to build the package. All the permissions are properly set on the files as well. Do the following to make use of the file:
 
-1. Download the *Baseline-Branding-Customizations.zip* file to use as a starting point.
+1. Download the [*Baseline-Branding-Customizations.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/Baseline-Branding-Customizations.zip) file to use as a starting point.
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
 3. You ***MUST*** move the uncompressed folder to /Users/Shared/ for everything to work correctly. Move the uncompressed folder named "Baseline-Branding-Customizations" to /Users/Shared/ on your drive.
 4. You'll find the Packages project file located inside the folder you moved. The path to the project file is /Users/Shared/Baseline-Branding-Customizations/Baseline-Branding-Customizations.pkgproj.
