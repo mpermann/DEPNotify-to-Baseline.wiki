@@ -14,7 +14,7 @@ There are several ways to create the required installer package. I will be using
 7. On the **Settings** tab, change the package *Identifier* value to an appropriate value. Using the reverse of your company email domain is a good option. I will be using *com.permannentcc.Baseline-Custom* as the value for this example.
 8. Change the version number to match the version of Baseline you will be adding to your project. I will be using *2.2.1* as the value for this example.
 9. Click the **Payload** tab then in the **Contents** section right-click on the root level storage icon and choose *Show Hidden Folders* from the pop-up menu. This will allow you to be able to see the hidden folders of the filesystem.
-10. Now you need to add the following folders and files to the project. To add an item, right-click on the destination path and choose either *New Folder* or *Add Files* from the pop-up menu. The files you add will come from the Baseline-main.zip file, this project and your own branding and icon files you've created. If you are building the first package type detailed above, omit the *BaselineConfig.plist* file listed below. If you are building the second package type detailed above, include the *BaselineConfig.plist* file listed below. The presence or absence of that file is the only difference between package one and two.
+10. Now you need to add the following folders and files to the project. To add an item, right-click on the destination path and choose either *New Folder* or *Add Files* from the pop-up menu. The files you add will come from the Baseline-main.zip file, this project and your own branding and icon files you've created.
 
 |**Item to Add**|**Name of Item**|**Destination Path**|**Permissions on Added Item**|
 | :- | :- | :- | :- |
