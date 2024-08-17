@@ -26,7 +26,7 @@ If you want to use a plist file to configure Baseline, you will need to deliver 
 |**Display Name**|*Rosetta*|
 |**Script Path**|*/usr/local/bin/jamf*|
 |**Arguments** |*policy -event install-rosetta*|
-|**Icon*** |*/usr/local/Baseline/Icons/Settings-Gear.png*|
+|**Icon** |*/usr/local/Baseline/Icons/Settings-Gear.png*|
 
 9. Repeat steps 7 and 8 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
 10. Enable the following items by putting a checkmark in the box next to the item name: *Show Progress Bar*, *Show Display Names on Progress Bar*, *Reinstall SwiftDialog*, and *Verbose Jamf Items*.
