@@ -42,7 +42,7 @@ You can save a bit of time and use the sample file as a starting point. The *Bas
 5. Open the Packages application and click the **Cancel** button when the "New Project" screen appears.
 6. Go to the **File** menu and choose "Open" and navigate to the appropriate path as referenced in step 4 and select the appropriate file and click the **Open** button.
 7. You'll need to adjust the package identifier by going to **Sidebar** > **Baseline-Branding-Customizations** > **Settings** > **Identifier** and changing it to a value appropriate for your organization.
-8. Now you can click on the Payload tab to begin replacing the provided example files with ones you've created yourself. You will also need to modify the *Registration.sh* script. Check out the "Customizing the Register Your Mac" section for further details on what you may need to modify in the *Registration.sh* script. Things you want to change include:
+8. Now you can click on the Payload tab to begin replacing the provided example files with ones you've created yourself. You will also need to modify the *Registration.sh* script. Check out the "[Registration.sh Modifications](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-Customizing-Scripts#registrationsh-modifications)" section for further details on what you may need to modify in the *Registration.sh* script. Things you want to change include:
    1. Branding logos:
       1. `/Library/Application Support/Dialog/Dialog.png` - keep the same name for your replacement of the *Dialog.png* file
       1. `/usr/local/Baseline/Icons/Logo.png` - keep the same name for your replacement of the *Logo.png* file
