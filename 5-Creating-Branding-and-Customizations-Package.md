@@ -12,7 +12,7 @@ There are several ways to create the required installer package. I will be using
 5. Click on the *Baseline-Branding-Customizations* package listed in the sidebar.
 6. On the **Settings** tab, change the package *Identifier* value to an appropriate value. Using the reverse of your company email domain is a good option. I will be using *com.permannentcc.Baseline-Branding-Customizations* as the value for this example.
 7. Click the **Payload** tab then in the **Contents** section right-click on the root level storage icon and choose *Show Hidden Folders* from the pop-up menu. This will allow you to be able to see the hidden folders of the filesystem.
-8. Now you need to add the following folders and files to the project. To add an item, right-click on the destination path and choose either *New Folder* or *Add Files* from the pop-up menu. The files you add will come from this project and your own branding and icon files you've created.
+8. Now you need to add the following folders and files to the project. To add an item, right-click on the destination path and choose either *New Folder* or *Add Files* from the pop-up menu. The files you add will come from this project and your own branding and icon files you've created. Be sure to use your customized files where appropriate.
 
 |**Item to Add**|**Name of Item**|**Destination Path**|**Permissions on Added Item**|
 | :- | :- | :- | :- |
