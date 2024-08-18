@@ -69,6 +69,7 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 
 
 ## Creating Configuration Profile – iMazing Profile Editor Plist Upload Method
+https://github.com/user-attachments/assets/bac6a1f6-1d6f-4754-827e-256a6081ae76
 
 1. Download [iMazing Profile Editor](https://imazing.com/profile-editor), install it in your Applications folder and launch the app.
 2. On the General panel, enter BaselineConfig for the Name of the profile.
