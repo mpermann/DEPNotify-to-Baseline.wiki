@@ -120,7 +120,7 @@ Note: You will want to make sure the profile is delivered as soon as possible. B
 
 ## Using Sample Template File
 
-For the two iMazing Profile Editor methods above, you can save a bit of time and use the *BaselineConfig.mobileconfig.zip* file as a starting point for those two methods. Do the following to make use of the template file:
+For the iMazing Profile Editor method above, you can save a bit of time and use the *BaselineConfig.mobileconfig.zip* file as a starting point. Do the following to make use of the template file:
 
 1. Download the [*BaselineConfig.mobileconfig.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/BaselineConfig.mobileconfig.zip) file.
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
