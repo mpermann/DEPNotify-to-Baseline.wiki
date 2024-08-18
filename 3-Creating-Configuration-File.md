@@ -9,7 +9,6 @@ Note: You will want to make sure the profile is delivered as soon as possible. B
 
 
 ## Creating Configuration Profile – Jamf Pro JSON Method
-![](https://github.com/mpermann/DEPNotify-to-Baseline/blob/7bbef9ad626ece32c51b1a32de415b638dafde75/Extras/Creating%20Configuration%20Profile%20-%20Jamf%20Pro%20JSON%20Method.mp4)
 
 1. Download the Jamf JSON [file](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json) to your computer.
 2. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
