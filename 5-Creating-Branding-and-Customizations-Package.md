@@ -2,7 +2,7 @@
 
 There are several ways to create the required installer package. I will be using WhiteBox's Packages application to build the package. This package does not need to be signed but will need to be hosted on an https site. There is a *Branding-Customizations.sh* script, that will also need to be hosted on an https site, that will be used to download and install the *Baseline-Branding-Customizations.pkg*. This package will be used with a Baseline configuration delivered with a configuration profile.
 
-Note: There is an example *BaselineConfig.mobileconfig.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
+Note: There is an example *Baseline-Branding-Customizations.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
 
 
 
