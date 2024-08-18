@@ -9,7 +9,7 @@ Note: You will want to make sure the profile is delivered as soon as possible. B
 
 
 ## Creating Configuration Profile – Jamf Pro JSON Method
-
+[Video](https://github.com/mpermann/DEPNotify-to-Baseline/blob/7bbef9ad626ece32c51b1a32de415b638dafde75/Extras/Creating%20Configuration%20Profile%20-%20Jamf%20Pro%20JSON%20Method.mp4)
 1. Download the Jamf JSON [file](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json) to your computer.
 2. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
 3. Give your profile a name (I'll use *Baseline ADE Setup* for this example) and optionally a description (I'll use *Baseline configuration for ADE set up of computer.* for this example), and category. Make sure the **Level** is set as *Computer Level* with *Install Automatically* as the **Distribution Method**.
