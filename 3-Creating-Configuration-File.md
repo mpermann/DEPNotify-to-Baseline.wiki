@@ -128,13 +128,14 @@ For the two iMazing Profile Editor methods above, you can save a bit of time and
 4. Click on the Baseline by Second Son Consulting on the left side to view and edit the payload.
 5. Under the **Scripts** section, click once on the _Rosetta_ example and click the **-** button to remove it.
 6. Under the **Scripts** section, click the **+** button to add an item.
-6. Save the changes to the file.
-7. Go to the **Payload** menu and choose "*Export Configuration Payload as Plist*" to export the configuration as a plist file.
-8. Name the file "*BaselineConfig.plist*" and choose a location to save it and click the **Export** button.
-9. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
-10. Give your profile a name (I'll use *Baseline ADE Setup* for this example) and optionally a description (I'll use *Baseline configuration for ADE set up of computer.* for this example), and category. Make sure the **Level** is set as *Computer Level* with *Install Automatically* as the **Distribution Method**.
-11. Click the **Application & Custom Settings** payload and choose **Upload** and click the **Add** button.
-12. Enter *com.secondsonconsulting.baseline* for the **Preference Domain**.
-13. Click the **Upload** button and locate and select the "*BaselineConfig.plist*" created earlier and click the Upload button.
-14. Set the **Scope** > **Targets** to an appropriate value.
-15. Click the **Save** button to save and close the profile.
+7. Enter the Jamf Pro policy information you recorded earlier in the example table.
+8. Repeat steps 6 and 7 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
+9. Go to the **Payload** menu and choose "*Export Configuration Payload as Plist*" to export the configuration as a plist file.
+10. Name the file "*BaselineConfig.plist*" and choose a location to save it and click the **Export** button.
+11. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
+12. Give your profile a name (I'll use *Baseline ADE Setup* for this example) and optionally a description (I'll use *Baseline configuration for ADE set up of computer.* for this example), and category. Make sure the **Level** is set as *Computer Level* with *Install Automatically* as the **Distribution Method**.
+13. Click the **Application & Custom Settings** payload and choose **Upload** and click the **Add** button.
+14. Enter *com.secondsonconsulting.baseline* for the **Preference Domain**.
+15. Click the **Upload** button and locate and select the "*BaselineConfig.plist*" created earlier and click the Upload button.
+16. Set the **Scope** > **Targets** to an appropriate value.
+17. Click the **Save** button to save and close the profile.
