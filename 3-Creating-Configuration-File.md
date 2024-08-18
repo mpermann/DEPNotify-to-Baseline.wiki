@@ -9,8 +9,6 @@ Note: You will want to make sure the profile is delivered as soon as possible. B
 
 
 ## Creating Configuration Profile – Jamf Pro JSON Method
-[Video]
-
 https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 
 
