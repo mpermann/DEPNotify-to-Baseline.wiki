@@ -126,7 +126,7 @@ For the two iMazing Profile Editor methods above, you can save a bit of time and
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
 3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfig.mobileconfig* and click the **Open** button.
 4. Click on the Baseline by Second Son Consulting on the left side to view and edit the payload.
-5. Under the ***Scripts*** section, click once on the _Rosetta_ example and click the ***-*** button to remove it.
+5. Under the ***Scripts*** section, click once on the _Rosetta_ example and click the **-** button to remove it.
 6. Save the changes to the file.
 7. Go to the **Payload** menu and choose "*Export Configuration Payload as Plist*" to export the configuration as a plist file.
 8. Name the file "*BaselineConfig.plist*" and choose a location to save it and click the **Export** button.
