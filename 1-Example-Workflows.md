@@ -18,7 +18,7 @@ Below are the steps needed to create workflow 1 which utilizes a custom created 
 
 # Workflow 2 - Standard Baseline package
 
-Below are the steps needed to create workflow 2 which utilizes a standard Baseline package and publicly https hosted *Branding-Customizations.sh* script and *Baseline-Branding-Customizations.pkg* package with all the necessary assets for the workflow as part of the package. You will need all 3 of the tools listed earlier to create this workflow.
+Below are the steps needed to create workflow 2 which utilizes a standard Baseline package and publicly https hosted *Branding-Customizations.sh* script and *Baseline-Branding-Customizations.pkg* package with all the necessary assets for the workflow as part of the package. You will need 3 of the tools listed earlier to create this workflow.
 
 1. [Customize the *Registration.sh* script](https://github.com/mpermann/DEPNotify-to-Baseline/wiki/2-Customizing-Scripts#registrationsh-modifications)
    1. Edit the *departmentList* and *buildingList* to match exactly the lists in your Jamf Pro server.
