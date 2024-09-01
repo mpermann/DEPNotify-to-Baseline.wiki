@@ -141,12 +141,13 @@ https://github.com/user-attachments/assets/bac6a1f6-1d6f-4754-827e-256a6081ae76
 
 ## Using Sample Template File
 
-For the iMazing Profile Editor method above, you can save a bit of time and use the *BaselineConfig.mobileconfig.zip* file as a starting point. Do the following to make use of the template file:
+For the iMazing Profile Editor method above, you can save a bit of time and use the *BaselineConfigWorkflow2.mobileconfig.zip* file as a starting point. Do the following to make use of the template file:
 
-1. Download the [*BaselineConfig.mobileconfig.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/BaselineConfig.mobileconfig.zip) file.
+1. Download the [*BaselineConfigWorkflow2.mobileconfig.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/BaselineConfigWorkflow2.mobileconfig.zip) file.
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
-3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfig.mobileconfig* and click the **Open** button.
+3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfigWorkflow2.mobileconfig* and click the **Open** button.
 4. Click on the Baseline by Second Son Consulting on the left side to view and edit the payload.
+5. Under the **InitialScripts** section, click once on the _Branding-Customizations_ example and change the URL in **Script Path** to the public URL of the Branding-Customizations.sh script you recorded earlier.
 5. Under the **Scripts** section, click once on the _Rosetta_ example and click the **-** button to remove it.
 6. Under the **Scripts** section, click the **+** button to add an item.
 7. Enter the Jamf Pro policy information you recorded earlier in the example table.
