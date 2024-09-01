@@ -51,9 +51,9 @@ Note: The "*BaselineConfig.plist*" file will be part of the *Baseline-Custom.pkg
 
 You can save a bit of time and use the *BaselineConfig.mobileconfig.zip* file as a starting point. Do the following to make use of the template file:
 
-1. Download the [*BaselineConfig.mobileconfig.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/BaselineConfig.mobileconfig.zip) file.
+1. Download the [*BaselineConfigWorkflow1.mobileconfig.zip*](https://github.com/mpermann/DEPNotify-to-Baseline/raw/main/Sample%20Files/BaselineConfigWorkflow1.mobileconfig.zip) file.
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
-3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfig.mobileconfig* and click the **Open** button.
+3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfigWorkflow1.mobileconfig* and click the **Open** button.
 4. Click on the Baseline by Second Son Consulting on the left side to view and edit the payload.
 5. Under the **Scripts** section, click once on the _Rosetta_ example and click the **-** button to remove it.
 6. Under the **Scripts** section, click the **+** button to add an item.
