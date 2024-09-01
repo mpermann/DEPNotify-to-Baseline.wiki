@@ -90,11 +90,19 @@ https://github.com/user-attachments/assets/bac6a1f6-1d6f-4754-827e-256a6081ae76
 
 |**Item**|**Value**|
 | :- | :- |
+|**Display Name**|*Branding-Customizations*|
+|**Script Path**|*Enter the public URL to the Branding-Customizations.sh you recorded earlier*|
+
+7. Under the **InitialScripts** section, click the **+** button to add an item.
+8. Enter the following values for the specific items:
+
+|**Item**|**Value**|
+| :- | :- |
 |**Display Name**|*Register Your Mac*|
 |**Script Path**|*/usr/local/Baseline/Scripts/Registration.sh*|
 
-7. Under the **Scripts** section, click the **+** button to add an item.
-8. Enter the following values for the specific items:
+9. Under the **Scripts** section, click the **+** button to add an item.
+10. Enter the following values for the specific items:
 
 |**Item**|**Value**|
 | :- | :- |
@@ -103,30 +111,30 @@ https://github.com/user-attachments/assets/bac6a1f6-1d6f-4754-827e-256a6081ae76
 |**Arguments** |*policy -event install-rosetta*|
 |**Icon*** |*/usr/local/Baseline/Icons/Settings-Gear.png*|
 
-9. Repeat steps 7 and 8 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
-10. Enable the following items by putting a checkmark in the box next to the item name: *Show Progress Bar*, *Show Display Names on Progress Bar*, *Reinstall SwiftDialog*, and *Verbose Jamf Items*.
-11. Change the **Dialog List Window Options** value to:
+11. Repeat steps 7 and 8 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
+12. Enable the following items by putting a checkmark in the box next to the item name: *Show Progress Bar*, *Show Display Names on Progress Bar*, *Reinstall SwiftDialog*, and *Verbose Jamf Items*.
+13. Change the **Dialog List Window Options** value to:
 
 *--title "Installing Required Applications" --message "This may take a few minutes..." --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-12. Change the **Dialog Success Window Options** value to:
+14. Change the **Dialog Success Window Options** value to:
 
 *--title "Required Application Install Completed" --message "Installation Complete. Restarting Your Mac." --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-13. Change the **Dialog Failure Window Options** value to:
+15. Change the **Dialog Failure Window Options** value to:
 
 *--title "Something Went Wrong" --message "Please Contact the IT Department" --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-14. Save the profile using "*BaselineConfig.mobileconfig*" for the name.
-15. Go to the **Payload** menu and choose "*Export Configuration Payload as Plist*" to export the configuration as a plist file.
-16. Name the file "*BaselineConfig.plist*" and choose a location to save it and click the **Export** button.
-17. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
-18. Give your profile a name (I'll use *Baseline ADE Setup* for this example) and optionally a description (I'll use *Baseline configuration for ADE set up of computer.* for this example), and category. Make sure the **Level** is set as *Computer Level* with *Install Automatically* as the **Distribution Method**.
-19. Click the **Application & Custom Settings** payload and choose **Upload** and click the **Add** button.
-20. Enter *com.secondsonconsulting.baseline* for the **Preference Domain**.
-21. Click the **Upload** button and locate and select the "*BaselineConfig.plist*" created earlier and click the Upload button.
-22. Set the **Scope** > **Targets** to an appropriate value.
-23. Click the **Save** button to save and close the profile.
+16. Save the profile using "*BaselineConfig.mobileconfig*" for the name.
+17. Go to the **Payload** menu and choose "*Export Configuration Payload as Plist*" to export the configuration as a plist file.
+18. Name the file "*BaselineConfig.plist*" and choose a location to save it and click the **Export** button.
+19. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
+20. Give your profile a name (I'll use *Baseline ADE Setup* for this example) and optionally a description (I'll use *Baseline configuration for ADE set up of computer.* for this example), and category. Make sure the **Level** is set as *Computer Level* with *Install Automatically* as the **Distribution Method**.
+21. Click the **Application & Custom Settings** payload and choose **Upload** and click the **Add** button.
+22. Enter *com.secondsonconsulting.baseline* for the **Preference Domain**.
+23. Click the **Upload** button and locate and select the "*BaselineConfig.plist*" created earlier and click the Upload button.
+24. Set the **Scope** > **Targets** to an appropriate value.
+25. Click the **Save** button to save and close the profile.
 
 \*Note: You can't upload the *BaselineConfig.mobileconfig* file created above to Jamf Pro unless it's signed first as it won't be properly interpreted.
 
