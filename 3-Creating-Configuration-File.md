@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 |**Item**|**Value**|
 | :- | :- |
 |**Display Name**|*Branding-Customizations*|
-|**Script Path**|*Enter the URL to the Branding-Customizations.sh you recorded earlier*|
+|**Script Path**|*Enter the public URL to the Branding-Customizations.sh you recorded earlier*|
 
 13. Enter the following values for the specific items:
 
