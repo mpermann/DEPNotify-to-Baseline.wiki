@@ -2,7 +2,7 @@
 
 There are several ways to create the configuration plist file for Baseline. I will detail how to create a plist-style configuration file using iMazing Profile Editor.
 
-Note: There is an example *BaselineConfig.mobileconfig.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
+Note: There is an example *BaselineConfigWorkflow1.mobileconfig.zip* file you can download and use as a starting point to save time. More information about doing that at the end of this section.
 
 ## Creating Plist Configuration File – iMazing Profile Editor Export Method
 https://github.com/user-attachments/assets/fbf29919-15af-4ce9-b82a-7ca4e504ca5f
