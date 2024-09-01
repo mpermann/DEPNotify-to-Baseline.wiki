@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 |**Show Progress Bar**|*true*|
 |**Show Display Names on Progress Bar**|*true*|
 |**Reinstall SwiftDialog**|*true*|
-|**Verbose Jamf Items**|*true*.|
+|**Verbose Jamf Items**|*true*|
 
 23. Change the **Dialog List Window Options** value to:
 
