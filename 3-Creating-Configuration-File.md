@@ -147,7 +147,7 @@ For the iMazing Profile Editor method above, you can save a bit of time and use 
 2. If the file doesn't automatically uncompress itself, double-click it to manually do it.
 3. Open the iMazing Profile Editor and go to the **File** menu and choose "*Open*" and then locate and select the *BaselineConfigWorkflow2.mobileconfig* and click the **Open** button.
 4. Click on the Baseline by Second Son Consulting on the left side to view and edit the payload.
-5. Under the **InitialScripts** section, click once on the _Branding-Customizations_ example and change the URL in **Script Path** to the public URL of the Branding-Customizations.sh script you recorded earlier.
+5. Under the **InitialScripts** section, click once on the _Branding-Customizations_ example and change the URL in **Script Path** to the public URL of the *Branding-Customizations.sh* script you recorded earlier.
 5. Under the **Scripts** section, click once on the _Rosetta_ example and click the **-** button to remove it.
 6. Under the **Scripts** section, click the **+** button to add an item.
 7. Enter the Jamf Pro policy information you recorded earlier in the example table.
