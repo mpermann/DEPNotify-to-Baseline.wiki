@@ -30,17 +30,20 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 |**Display Name**|*Branding-Customizations*|
 |**Script Path**|*Enter the public URL to the Branding-Customizations.sh you recorded earlier*|
 
-13. Enter the following values for the specific items:
+13. Under the **InitialScripts** section, click the **Add Item** button.
+14. Under Item 2, click the **Add/Remove properties** button.
+15. Uncheck the *MD5* and *Arguments* options then click the **Apply** button.
+16. Enter the following values for the specific items:
 
 |**Item**|**Value**|
 | :- | :- |
 |**Display Name**|*Register Your Mac*|
 |**Script Path**|*/usr/local/Baseline/Scripts/Registration.sh*|
 
-14. Under the **Scripts** section, click the **Add Item** button.
-15. Under Item 1, click the **Add/Remove properties** button.
-16. Uncheck the *MD5* and *Subtitle* options then click the **Apply** button.
-17. Enter the following values for the specific items:
+17. Under the **Scripts** section, click the **Add Item** button.
+18. Under Item 1, click the **Add/Remove properties** button.
+19. Uncheck the *MD5* and *Subtitle* options then click the **Apply** button.
+20. Enter the following values for the specific items:
 
 |**Item**|**Value**|
 | :- | :- |
@@ -49,8 +52,8 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 |**Arguments** |*policy -event install-rosetta*|
 |**Icon*** |*/usr/local/Baseline/Icons/Settings-Gear.png*|
 
-18. Repeat steps 13 through 16 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
-19. Change the following values for the specific items:
+21. Repeat steps 13 through 16 for each Jamf policy you want to run. Change the **Display Name**, **Arguments** and **Icon** values to appropriate settings for each policy.
+22. Change the following values for the specific items:
 
 |**Item**|**Value**|
 | :- | :- |
@@ -59,20 +62,20 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 |**Reinstall SwiftDialog**|*true*|
 |**Verbose Jamf Items**|*true*.|
 
-20. Change the **Dialog List Window Options** value to:
+23. Change the **Dialog List Window Options** value to:
 
 *--title "Installing Required Applications" --message "This may take a few minutes..." --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-21. Change the **Dialog Success Window Options** value to:
+24. Change the **Dialog Success Window Options** value to:
 
 *--title "Required Application Install Completed" --message "Installation Complete. Restarting Your Mac." --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-22. Change the **Dialog Failure Window Options** value to:
+25. Change the **Dialog Failure Window Options** value to:
 
 *--title "Something Went Wrong" --message "Please Contact the IT Department" --icon "/Library/Application Support/Dialog/Dialog.png"*
 
-23. Set the **Scope** > **Targets** to an appropriate value.
-24. Click the **Save** button to save and close the profile.
+26. Set the **Scope** > **Targets** to an appropriate value.
+27. Click the **Save** button to save and close the profile.
 
 
 ## Creating Configuration Profile – iMazing Profile Editor Plist Upload Method
