@@ -9,8 +9,6 @@ Note: You will want to make sure the profile is delivered as soon as possible. B
 
 
 ## Creating Configuration Profile – Jamf Pro JSON Method
-https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
-
 
 1. Download the Jamf JSON [file](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json) to your computer.
 2. Go to your Jamf Pro dashboard and click on **Computers** > **Configuration Profiles** > **New** to create a new profile.
@@ -79,7 +77,6 @@ https://github.com/user-attachments/assets/ef99d7b1-ac2e-4937-ac00-152de5a5f1dc
 
 
 ## Creating Configuration Profile – iMazing Profile Editor Plist Upload Method
-https://github.com/user-attachments/assets/bac6a1f6-1d6f-4754-827e-256a6081ae76
 
 1. Download [iMazing Profile Editor](https://imazing.com/profile-editor), install it in your Applications folder and launch the app.
 2. On the General panel, enter BaselineConfig for the Name of the profile.
